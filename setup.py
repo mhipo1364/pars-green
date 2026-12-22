@@ -50,5 +50,5 @@ setup(
     packages=['pars_green'],
     # What does your project relate to?
     keywords='pars green soap',
-    install_requires=['zeep==2.5.0'],
+    install_requires=['zeep==5.0.0'],
 )
